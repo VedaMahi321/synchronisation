@@ -1,6 +1,6 @@
 # Synchronisation
 
-[![checks](https://github.com/VedaMahi321/synchronisation/actions/workflows/checks.yml/badge.svg)](https://github.com/VedaMahi321/synchronisation/actions/workflows/checks.yml)
+[![checks](https://github.com/VedaMahi321/synchronisation/actions/workflows/checks.yml/badge.svg)](https://github.com/VedaMahi321/synchronisation/actions/workflows/checks.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25416856.svg)](https://doi.org/10.5281/zenodo.25416856)
 
 How a receiver finds the carrier frequency, the carrier phase, the symbol instant and the start of a frame, each
 built from its definition and checked against a closed-form result. Every check is implemented twice, in Python
